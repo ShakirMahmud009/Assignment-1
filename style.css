@@ -116,3 +116,83 @@
     color: #575757;
     font-size: 14px;
 }
+
+.pricing-container{
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    margin-bottom: 40px;
+}
+
+.spot-cards{
+    flex: 1;
+    border: 1px solid;
+    max-width: 312px;
+    padding: 32px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.spot-cards li::marker {
+  color: #2563EB;
+}
+
+#pro-card{
+    background-color: #0D1B2A;
+    color: #FFFFFF;
+}
+
+.type{
+    color: #888888;
+    font-size: 13px;
+}
+
+#pro-type{
+    color: #93C5FD;
+    font-size: 13px;
+}
+
+span{
+    font-weight: 750;
+    font-size: 44px;
+}
+
+.spot-cards ul{
+    padding-left: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 14px;
+}
+
+#white-btn{
+    border: 1px solid #2563EB;
+    color: #2563EB;
+    font-weight: 580;
+    padding:10px;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #FFFFFF;
+}
+
+#white-btn-2{
+    border: 1px solid #0D1B2A;
+    color: #0D1B2A;
+    font-weight: 580;
+    padding:10px;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #FFFFFF;
+}
+
+#pro-btn{
+    border: 0px;
+    color: #FFFFFF;
+    font-weight: 580;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #2563EB;
+}
