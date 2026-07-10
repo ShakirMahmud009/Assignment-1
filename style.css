@@ -1,3 +1,5 @@
+/*Doing a global reset on every load and setting a default font*/
+
 *{
     margin: 0;
     padding: 0;
@@ -5,6 +7,8 @@
     font-family: "Inter", sans-serif;
     font-optical-sizing: auto;
 }
+
+/*Navigation designs*/
 
 .nav-container{
     display: flex;
@@ -33,6 +37,8 @@
     border: 0px white;
     cursor: pointer;
 }
+
+/*Header/Banner Designs*/
 
 .header-container{
     background-image: 
@@ -66,12 +72,16 @@
     cursor: pointer;
 }
 
+/*For each big headings at the start of every section*/
+
 .title-card{
     font-size: 56px;
     font-weight: bolder;
     color:#000102;
     text-align: center;
 }
+
+/*Speaker section design using grid*/
 
 .speakers-container{
     display: grid;
@@ -119,6 +129,8 @@
     font-size: 14px;
 }
 
+/*For the pick your spot section design where the pro card is done more individually as it has a different design than the other two*/
+
 .pricing-container{
     display: flex;
     justify-content: center;
@@ -148,21 +160,35 @@
 
 #pro-card{
     background-color: #0D1B2A;
+}
+
+#pro-card li::marker{
+    color: #93C5FD;
+}
+
+#pro-card span{
     color: #FFFFFF;
 }
 
 #pro-card hr{
-    border: 1px solid #E5E7EB;
+    border: 1px solid #a8a4a4;
 }
 
 .type{
     color: #888888;
     font-size: 13px;
+    font-weight: 500;
 }
 
 #pro-type{
     color: #93C5FD;
     font-size: 13px;
+    font-weight: 500;
+}
+
+#pro-type-desc{
+    color: #FFFFFF;
+    font-size: 14px;
 }
 
 span{
@@ -208,6 +234,8 @@ span{
     background-color: #2563EB;
 }
 
+/*The challenge part (Placeholder section) of the assignment where the idea of DevConf Highlights design is taken from Chatgpt*/
+
 .highlights-container{
     display: flex;
     justify-content: center;
@@ -241,9 +269,11 @@ span{
     margin-bottom: 40px;
 }
 
+/*Designs for the footer section*/
+
 .footer-container{
     background-color: #0D1B2A;
-    padding: 20px 75px;
+    padding: 30px 75px;
 }
 
 .footer-container a{

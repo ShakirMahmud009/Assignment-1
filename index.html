@@ -4,15 +4,22 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DevConf 2026</title>
+
+    <!-- font downloaded from google fonts -->
+
     <link rel="stylesheet" href="./style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
 </head>
 <body>
+
+    <!-- navigation bar with many links -->
+     
     <nav class="nav-container">
         <div>
-            <img src="./assets/logo.png">
+            <a href="#"><img src="./assets/logo.png"></a>
         </div>
         <div class="nav-links">
             <ul>
@@ -27,6 +34,9 @@
             <button class="blue-btn">Register Now</button>
         </div>
     </nav>
+
+    <!-- header/banner section with a registration link done with grid features of css and the background image is added with css with its overlay also  -->
+
     <header class="header-container">
         <div>
             <h1>Code. <i>Connect.</i> Create</h1>
@@ -38,7 +48,13 @@
         </div>
     </header>
     <br><br><br>
+
+    <!-- main section begins here -->
+
     <main>
+
+        <!-- speakers section done with a 2x2 grid -->
+
         <p class="title-card">Meet the Speakers</p>
         <section class="speakers-container">
             <div class="speaker">
@@ -74,12 +90,15 @@
                 </div>
             </div>
         </section>
+
+        <!-- secure your spot or the pricing section where the pro spot is done more individually with ids as its properties arent so common like the other two spots  -->
+
         <p class="title-card">Secure Your Spot</p><br>
         <p style="color:#575757;text-align: center;">Early-bird pricing ends August 15, 2026.</p><br>
         <section class="pricing-container">
             <div class="spot-cards">
                 <p class="type">STANDARD</p>
-                <p><span>$399</span><br>per person</p>
+                <p><span>$399</span></p><p style="color: #888888;font-size: 13px;">per person</p>
                 <hr>
                 <ul>
                     <li>Access to all 3 conference days</li>
@@ -93,9 +112,9 @@
             </div>
             <div class="spot-cards" id="pro-card">
                 <p id="pro-type">PRO</p>
-                <p><span>$749</span><br>per person</p>
+                <p><span>$749</span></p><p style="color: #888888;font-size: 13px;">per person</p>
                 <hr>
-                <ul>
+                <ul id="pro-type-desc">
                     <li>Everything in Standard</li>
                     <li>Unlimited workshop access</li>
                     <li>Speaker meet & greet</li>
@@ -107,7 +126,7 @@
             </div>
             <div class="spot-cards">
                 <p class="type">TEAM</p>
-                <p><span>$5,999</span><br>up to 10 people</p>
+                <p><span>$5,999</span></p><p style="color: #888888;font-size: 13px;">up to 10 people</p>
                 <hr>
                 <ul>
                     <li>Everything in Pro (10 seats)</li>
@@ -120,6 +139,9 @@
                 <button id="white-btn-2">Contact Us</button>
             </div>
         </section>
+
+        <!-- The challenge part of this assignment where the highlights of DevConf's past and present achivements are shown the design of this section is inspired by chatgpt but the code is done by me -->
+
         <p class="title-card">DevConf Highlights<br>(2022-2026)</p>
         <section class="highlights-container">
             <div class="highlight">
@@ -153,6 +175,9 @@
         </section>
         <p id="end-quote"><i>"Connecting Developers. Inspiring Innovation."</i></p>
     </main>
+
+    <!-- After the main section, comes the footer section here the social media link icons are downloaded from icons8.com and as I made an DevConf highlights I changed the copyright year from only 2026 to 2022-2026 -->
+
     <footer class="footer-container">
         <div class="first-part">
             <div>
@@ -169,7 +194,7 @@
         <hr>
         <div class="second-part">
             <div>
-                <p>© 2026 DevConf. All rights reserved.</p>
+                <p>© 2022-2026 DevConf. All rights reserved.</p>
             </div>
             <div>
                 <ul class="extra-rules">
@@ -180,5 +205,7 @@
         </div>
     </footer>
     
+    <!-- here Assignment-1 ends -->
+
 </body>
 </html>
