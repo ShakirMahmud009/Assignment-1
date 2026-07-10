@@ -126,13 +126,17 @@
 
 .spot-cards{
     flex: 1;
-    border: 1px solid;
+    border: 1px solid #E5E7EB;
     max-width: 312px;
     padding: 32px;
     border-radius: 12px;
     display: flex;
     flex-direction: column;
     gap: 12px;
+}
+
+.spot-cards hr{
+    border: 1px solid #E5E7EB;
 }
 
 .spot-cards li::marker {
@@ -142,6 +146,10 @@
 #pro-card{
     background-color: #0D1B2A;
     color: #FFFFFF;
+}
+
+#pro-card hr{
+    border: 1px solid #E5E7EB;
 }
 
 .type{
@@ -195,4 +203,46 @@ span{
     border-radius: 8px;
     cursor: pointer;
     background-color: #2563EB;
+}
+
+.footer-container{
+    background-color: #0D1B2A;
+    padding: 20px 75px;
+}
+
+.footer-container a{
+    cursor: pointer;
+}
+
+.footer-container hr{
+    border: 1px solid #f9f7f751;
+}
+
+.first-part{
+    display: flex;
+    justify-content: space-between;
+}
+
+.first-part ul{
+    list-style: none;
+    display: flex;
+}
+
+.second-part{
+    display: flex;
+    justify-content: space-between;
+    color: #FFFFFF;
+    font-size: 14px;
+    margin-top: 11px;
+}
+
+.second-part ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.second-part ul a{
+    text-decoration: none;
+    color: #FFFFFF;
 }
