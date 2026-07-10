@@ -1,0 +1,4 @@
+Prompt-1:Today i was making a dev conference website with a good navbar, a banner with some text on it then i made the people who will speak at that conference and also the pricing for attending that conference now theres this empty placeholder section i want to replace with something good which im not sure i have many options like e.g. Sponsors, Venue, FAQ, Newsletter Signup, Hackathon Details, Past Highlights, Job Board, etc now what do u think i should do and give me with small design ideas now you have to tell me which is best according to you and tell me about their designs so i get a clear idea
+
+
+<!-- then chatgpt ranked all the ideas where he sugested making the highlights as he liked that most and ranked it 1st he also made a small structure of it with just symbols (not image) so which inspired me to make the devconf highlight section -->
